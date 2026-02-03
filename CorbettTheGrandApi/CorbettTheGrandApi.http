@@ -1,0 +1,6 @@
+@CorbettTheGrandApi_HostAddress = http://localhost:5058
+
+GET {{CorbettTheGrandApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
